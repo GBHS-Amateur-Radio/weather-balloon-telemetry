@@ -1,10 +1,10 @@
-# GPS & Tracking
+# GPS Subsystem
 
-The GPS & Tracking subsystem is responsible for determining the position and altitude of the high-altitude balloon payload throughout flight. Position data will be provided to the telemetry and recovery systems for tracking and recovery.
+The GPS subsystem is responsible for providing the position, altitude, velocity, and time data for the weather balloon throughout the flight. This subsystem will actively feed its data to the flight controller, which will transmit it using the telemetry subsystem for real-time tracking and recovery. Further, it's data will be actively stored onto the balloon's microSD card along with sensor data for post-flight analysis. 
 
 <br>
 
-## Development
+## System Architecture
 
 - [x] Initial GPS research
 - [x] Define subsystem requirements
