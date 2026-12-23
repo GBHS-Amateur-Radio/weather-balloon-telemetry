@@ -2,7 +2,7 @@
 
 The GPS subsystem is responsible for providing position, altitude, velocity, and time data throughout the weather balloon's flight. 
 
-This subsystem will actively feed its data to the flight controller, which will transmit it using the telemetry subsystem for real-time tracking and recovery. Further, its data will be actively stored on the balloon's microSD card along with sensor data for post-flight analysis. 
+This subsystem will actively feed its data to the flight controller, which will transmit it using the telemetry subsystem for real-time tracking and recovery. Further, its data will be actively stored on the balloon's microSD card along with sensor data for analysis after the flight. 
 
 
 ## System Architecture
