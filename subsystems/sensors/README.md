@@ -8,7 +8,7 @@ This data will help the team track the meteorological conditions the weather bal
 
 <br>
 
-
+![SPI Wiring Diagram](https://github.com/GBHS-Amateur-Radio/weather-balloon-telemetry/blob/main/subsystems/sensors/diagrams/spi-wiring-diagram.png)
 
 
 
