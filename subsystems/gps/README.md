@@ -12,7 +12,7 @@ This subsystem will actively feed its data to the flight controller, which will 
 ![GPS Wiring Diagram](https://github.com/GBHS-Amateur-Radio/weather-balloon-telemetry/blob/main/subsystems/gps/diagrams/gps-wiring-diagram.png)
 
 
-The subsystem uses two independent GPS receivers connected to two separate UART interfaces on the Arduino Mega 2560 Rev3 flight controller. The SAM-M10Q serves as the primary receiver, while the Adafruit Ultimate GPS provides a secondary position source for redundancy and comparison.
+The subsystem uses two independent GPS receivers connected to two separate UART interfaces on the Arduino Mega 2560 Rev3. The Arduino Mega acts as our flight controller. As for GPS units, the SAM-M10Q serves as the primary receiver, while the Adafruit Ultimate GPS provides a secondary position source for redundancy and comparison.
 
 
 ### UART Connections
@@ -24,7 +24,7 @@ The subsystem uses two independent GPS receivers connected to two separate UART 
 
 <br>
 
-The SAM-M10Q uses 3.3 V logic levels and is interfaced with the Arduino Mega through a logic-level shifter. The Adafruit Ultimate GPS communicates with 5V logic, so its connected directly to the Mega.
+The SAM-M10Q uses 3.3 V logic levels and is interfaced with the Arduino Mega through a logic-level shifter. The Adafruit Ultimate GPS communicates with 5V logic, so it's connected directly to the Mega.
 
 Using separate hardware UART interfaces allows both receivers to operate simultaneously without sharing a serial connection.
 
@@ -38,7 +38,7 @@ Detailed hardware documentation and integration notes are maintained in [`sam-m1
 
 ### Adafruit Ultimate GPS
 
-The Adafruit Ultimate GPS serves as the secondary GPS receiver. Its independent UART connection allows its output to be recorded alongside the SAM-M10Q data during testing and flight. It was not selected in our module comparison and is only added for redundancy and comparision because of its availability at no further expense. 
+The Adafruit Ultimate GPS serves as the secondary GPS receiver. Its independent UART connection allows its output to be recorded alongside the SAM-M10Q data during testing and flight. It was not selected in our module comparison and is only added for redundancy and comparison because of its availability at no further expense. 
 
 Detailed hardware documentation and integration notes are maintained in [`adafruit-ultimate-gps/`](https://github.com/GBHS-Amateur-Radio/weather-balloon-telemetry/tree/main/subsystems/gps/adafruit-ultimate-gps).
 
